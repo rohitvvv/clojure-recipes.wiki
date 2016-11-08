@@ -4,5 +4,5 @@ Learning a new language and a programming paradigm can be a daunting task. Cloju
 
 This repository has collection of very basic programming recipes that will help you learn clojure. 
 
-By no means it is complete. This repository will gradually mature to have many more. If you want to contribute please read the HowToContribute. 
+By no means it is complete. This repository will gradually mature to have many more. If you want to contribute please read the [HowToContribute](https://github.com/rohitvvv/clojure-recipes/wiki/How-To-Contribute). 
 
